@@ -1,0 +1,3 @@
+# Required packages for Beyond Bloom Filters ACSM Implementation
+numpy>=1.21.0
+mmh3>=3.0.0
